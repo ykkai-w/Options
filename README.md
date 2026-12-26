@@ -136,6 +136,6 @@ MIT License. 见 [LICENSE](./LICENSE)。
 
 ## 关于
 
-作者：Kai（CAU 金融学 & 数据科学 在读）
+作者：Kai
 联系：ykai.w@outlook.com
 主站：[dmrml.cn](https://dmrml.cn) —— DMR-ML
